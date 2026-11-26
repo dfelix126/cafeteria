@@ -1,0 +1,26 @@
+body{
+    background-color: #cee0e3; 
+    color: #3a2a00;
+    font-family: Arial, sans-serif;   
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container{
+max-width: 900px;
+margin: 0 auto; /*centraliza o bloco na tela */    
+}
+
+.topo{
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.menu{
+    list-style: none; 
+    display: flex; 
+    gap: 25px;
+    justify-content: center;
+}
